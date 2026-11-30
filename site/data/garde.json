@@ -3,417 +3,393 @@
   "source": "INAM, Institut National d'Assurance Maladie du Togo",
   "source_url": "https://www.inam.tg/pharmacies-de-garde/",
   "licence_annuaire": "© contributeurs OpenStreetMap, licence ODbL",
-  "verifie_le": "2026-11-30T00:21:34+00:00",
+  "verifie_le": "2026-11-30T19:20:00+00:00",
   "statut": "confirme",
-  "debut": "2026-11-23",
-  "fin": "2026-11-30",
-  "mise_a_jour_le": "2026-11-23T18:16:12+00:00",
+  "debut": "2026-11-30",
+  "fin": "2026-12-07",
+  "mise_a_jour_le": "2026-11-30T19:20:00+00:00",
   "pharmacies": [
     {
-      "nom": "Pharmacie Abraham",
-      "quartier": "Agoè",
-      "adresse": "AGOE - Logopé Kossigan",
-      "telephone": "+228 22 50 10 00",
-      "lat": 6.2346078,
-      "lon": 1.1753172
-    },
-    {
-      "nom": "Pharmacie Adonaï",
-      "quartier": "Agoè",
-      "adresse": "Face Hôtel la Plantation à Agoè-Nyivé",
-      "telephone": "+228 22 50 04 05",
-      "lat": 6.2319049,
-      "lon": 1.2104777
-    },
-    {
-      "nom": "Pharmacie Adouni",
-      "quartier": "",
-      "adresse": "Vakpossito-Logokomé, près du carrefour AISED",
-      "telephone": "+228 70 39 39 39",
+      "nom": "Pharmacieactuelle",
+      "quartier": "Ségbé",
+      "adresse": "Route de Ségbé; Quartier Sagbado - Adidogomé",
+      "telephone": "+228 90 61 46 44",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Aeroport",
-      "quartier": "",
-      "adresse": "Rte de l'Aéroport SITO",
-      "telephone": "+228 22 26 21 22",
-      "lat": 6.1689721,
-      "lon": 1.245859
-    },
-    {
-      "nom": "Pharmacie Akofa",
-      "quartier": "",
-      "adresse": "Av. Maman N' Danida Amoutivé",
-      "telephone": "+228 22 21 00 97",
-      "lat": 6.1431126,
-      "lon": 1.2299573
-    },
-    {
-      "nom": "Pharmacie Amen",
-      "quartier": "Adétikopé",
-      "adresse": "Marché Adétikopé, près de l'Eglise Catholique Christ-Roi",
-      "telephone": "+228 90 88 55 88",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Ave Maria",
-      "quartier": "Tokoin",
-      "adresse": "Face ENSF (Ecole Nationale des Sages Femmes) près du CHU Tokoin",
-      "telephone": "+228 22 22 33 01",
-      "lat": 6.1439701,
-      "lon": 1.2061066
-    },
-    {
-      "nom": "Pharmacie Besda",
+      "nom": "Pharmacieadidogome",
       "quartier": "Adidogomé",
-      "adresse": "Route de Kpalimé , Adidogomé Aménopé 04 BP : 604 Lomé - TOGO",
-      "telephone": "+228 22 51 05 29",
-      "lat": 6.1956179,
-      "lon": 1.1541753
-    },
-    {
-      "nom": "Pharmacie Bon Pasteur",
-      "quartier": "",
-      "adresse": "44 Av. de la libération, en face de Brother Home",
-      "telephone": "+228 22 21 13 67",
-      "lat": 6.1290342,
-      "lon": 1.224335
-    },
-    {
-      "nom": "Pharmacie Christ-roi",
-      "quartier": "",
-      "adresse": "Kagomé",
-      "telephone": "+228 22 27 46 66",
+      "adresse": "Face au camp 2ème RI d'Adidogomé",
+      "telephone": "+228 22 51 18 91",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Conseil",
+      "nom": "Pharmacieajp-abolave",
       "quartier": "",
-      "adresse": "Carrefour du CEG Sagbado Logoté",
-      "telephone": "+228 93 10 92 92",
-      "lat": 6.1936831,
-      "lon": 1.1304653
+      "adresse": "Djablé,sur la route d'abolavé, non loin de l'Institut Scolaire le Souverain",
+      "telephone": "+228 90 41 34 02",
+      "lat": null,
+      "lon": null
     },
     {
-      "nom": "Pharmacie de la Cite",
-      "quartier": "",
-      "adresse": "Boulevard du 30 Août - BP 8461 - LOME - TOGO",
-      "telephone": "+228 22 25 01 25",
-      "lat": 6.1711741,
-      "lon": 1.1900577
-    },
-    {
-      "nom": "Pharmacie Delali",
-      "quartier": "",
-      "adresse": "En face de l'hôpital de Cacavéli à 100 m entre la Cour d'Appel et le marché de Cacavéli",
-      "telephone": "+228 93 64 53 72",
-      "lat": 6.2078133,
-      "lon": 1.1952131
-    },
-    {
-      "nom": "Pharmacie Denis",
+      "nom": "Pharmaciealta",
       "quartier": "Agoè",
-      "adresse": "AGOE Kové, Carrefour Kpogli",
-      "telephone": "+228 93 08 46 40",
-      "lat": 6.2476092,
-      "lon": 1.1617103
+      "adresse": "AGOE Anonkui Route Mission Tové en face du Centre Culturel Loyola",
+      "telephone": "+228 22 25 94 47",
+      "lat": null,
+      "lon": null
     },
     {
-      "nom": "Pharmacie des Apotres",
+      "nom": "Pharmacieamitie",
       "quartier": "",
-      "adresse": "49, Bd Moboutou Sese Seko, Akodésséwa, non loin du Centre de Formation CAMA",
-      "telephone": "+228 70 45 38 05",
-      "lat": 6.1461027,
-      "lon": 1.2663128
-    },
-    {
-      "nom": "Pharmacie des Lilas",
-      "quartier": "Kégué",
-      "adresse": "123HDN, 07 Route de Kégué Boulevard Jean Paul 11 prolongé",
-      "telephone": "+228 96 16 55 89",
-      "lat": 6.1830548,
-      "lon": 1.2354178
-    },
-    {
-      "nom": "Pharmacie Dodji",
-      "quartier": "Bè",
-      "adresse": "Sé bé Akato, immeuble Akato la e non loin de l'E lise Catholique d'Akato",
-      "telephone": "+228 70 29 16 77",
+      "adresse": "72 Av. des Hydrocarbures (SOTED)",
+      "telephone": "+228 22 21 74 47",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Eclair",
-      "quartier": "Bè",
-      "adresse": "Rue Avenou, Bè Ahligo, dans le prolongement du Marché de Ahligo",
-      "telephone": "+228 96 80 09 06",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Epiphania",
-      "quartier": "Adidogomé",
-      "adresse": "Rue de La Pam a, Carrefour AGBEMADON, ADIDOGOME",
-      "telephone": "+228 70 40 10 52",
-      "lat": 6.1805044,
-      "lon": 1.1634997
-    },
-    {
-      "nom": "Pharmacie Esperance",
-      "quartier": "Nyékonakpoè",
-      "adresse": "Av F.J. STRAUSS, Face Ecole Française Nyékonakpoè (Rue Adjololo)",
-      "telephone": "+228 22 21 01 28",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Excellence",
-      "quartier": "Agoè",
-      "adresse": "AGOE Démakpoé Voie CEDEAO",
-      "telephone": "+228 22 50 24 47",
-      "lat": 6.241401,
-      "lon": 1.2012058
-    },
-    {
-      "nom": "Pharmacie Gbossime",
-      "quartier": "",
-      "adresse": "376, Boulevard de la Kara 08 B.P.: 80859 Lomé-TOGO",
-      "telephone": "+228 22 22 50 50",
-      "lat": 6.1594338,
-      "lon": 1.2056622
-    },
-    {
-      "nom": "Pharmacie Internationale",
-      "quartier": "Hédzranawoé",
-      "adresse": "Sise Marché de Hédzranawoé \"Assiyéyé\", Boulevard du Haho",
-      "telephone": "+228 22 26 89 94",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Iris",
-      "quartier": "",
-      "adresse": "Amadahomé, Imm. Havon, A 500m de la station CAP, Rue 50 m à coté des Casses Auto",
-      "telephone": "+228 91 68 48 04",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Klokpe",
-      "quartier": "",
-      "adresse": "Derrière la Foire Togo 2000",
-      "telephone": "+228 96 80 10 03",
-      "lat": 6.191227,
-      "lon": 1.260828
-    },
-    {
-      "nom": "Pharmacie la Patience",
-      "quartier": "Djagblé",
-      "adresse": "DJAGBLE, A 300 mètres du CMS (Ayokléfé)",
-      "telephone": "+228 70 05 23 39",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie la Shekinah",
-      "quartier": "Agoè",
-      "adresse": "AGOE-NYIVE Qt Atiomé carrefour Amadenta",
-      "telephone": "+228 93 33 92 05",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Laus Deo",
-      "quartier": "",
-      "adresse": "Rte de Léo 2000, face Clinique Besthesda- quartier Adidoadin",
-      "telephone": "+228 22 25 15 05",
-      "lat": 6.2070435,
-      "lon": 1.1831321
-    },
-    {
-      "nom": "Pharmacie le Destin",
-      "quartier": "Baguida",
-      "adresse": "A côté de l'Agence ECOBANK de Baguida",
-      "telephone": "+228 70 41 15 41",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie M'ba",
-      "quartier": "Agoè",
-      "adresse": "Agoè-Légbassito. Route de Mission Tové, 300 mètres après le marché de Légbassito",
-      "telephone": "+228 70 27 81 81",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Maëlys",
-      "quartier": "",
-      "adresse": "1688, Bd Malfakassa - Kpota en Face de NETADI",
-      "telephone": "+228 22 27 60 19",
-      "lat": 6.1679518,
-      "lon": 1.2754774
-    },
-    {
-      "nom": "Pharmacie Maina",
+      "nom": "Pharmacieapollon",
       "quartier": "Avédji",
-      "adresse": "Quartier AVEDJI, non loin de Hôpital Source de Vie, à 500m du Carrefour Y",
-      "telephone": "+228 70 43 65 34",
+      "adresse": "Avédji, Face complexe scolaire Makafui - Non loin du carrefour des hirondelles",
+      "telephone": "+228 93 50 42 55",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Misericorde",
+      "nom": "Pharmacieassurance",
+      "quartier": "Adétikopé",
+      "adresse": "Adétikopé, National NO l, non loin du marché",
+      "telephone": "+228 93 08 76 76",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciebaguida",
+      "quartier": "Baguida",
+      "adresse": "Face CMS de Baguida",
+      "telephone": "+228 70 42 47 77",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciebon Samaritain",
       "quartier": "Bè",
-      "adresse": "BE-KPOTA à 300M de NISSAN, A côté de la Station MRS",
-      "telephone": "+228 96 80 09 45",
-      "lat": 6.1568116,
-      "lon": 1.2526204
+      "adresse": "BE PA de SOUZA / Hôpital de BE",
+      "telephone": "+228 22 21 45 30",
+      "lat": null,
+      "lon": null
     },
     {
-      "nom": "Pharmacie Nabine",
+      "nom": "Pharmaciecampus",
+      "quartier": "Adéwi",
+      "adresse": "ADEWI - Boulevard de la Kara à côté de UTB",
+      "telephone": "+228 96 80 08 85",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacieclemence",
       "quartier": "Agoè",
-      "adresse": "Sise à Agoè Anomé dit Plateau (Route du Bar Plateau)",
-      "telephone": "+228 93 36 26 26",
-      "lat": 6.2182105,
-      "lon": 1.18285
-    },
-    {
-      "nom": "Pharmacie Nation",
-      "quartier": "",
-      "adresse": "Face ancien Marché TOTSI",
-      "telephone": "+228 22 25 99 65",
-      "lat": 6.1922583,
-      "lon": 1.1910253
-    },
-    {
-      "nom": "Pharmacie Nelly's",
-      "quartier": "Klémé",
-      "adresse": "Klémé Agokpanou, non loin du château d'eau, sur la voie de Ségbé à Sanguéra",
-      "telephone": "+228 92 01 11 00",
-      "lat": 6.2143127,
-      "lon": 1.1121838
-    },
-    {
-      "nom": "Pharmacie Observance",
-      "quartier": "Sogbossito",
-      "adresse": "SOGBOSSITO, en face de la station Total Energies à Côté du Camp BIR",
-      "telephone": "+228 22 50 48 60",
+      "adresse": "Rte de la Cour d'Appel, entre l'Agence CEET Agoè et l'Ecole privée La Source",
+      "telephone": "+228 70 19 35 35",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Point E",
+      "nom": "Pharmaciedieudonne",
+      "quartier": "Agoè",
+      "adresse": "AGOE-TELESSOU NON LOIN DE LA STATION CAP",
+      "telephone": "+228 70 44 84 59",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciedivina Gracia",
+      "quartier": "Agoè",
+      "adresse": "Quartier Agoè-Fiovi Carrefour Bafana-Bafana",
+      "telephone": "+228 93 83 91 00",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciedjidjole",
       "quartier": "Djidjolé",
-      "adresse": "506, rue 129 Aflao Gakli (Kiniti Gomè), à Djidjolé dans le von de la pharmacie Djidjolé",
-      "telephone": "+228 22 51 91 71",
+      "adresse": "DJIDJOLE",
+      "telephone": "+228 22 25 65 12",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Providence",
+      "nom": "Pharmacieemmanuel",
+      "quartier": "Kodjoviakopé",
+      "adresse": "637, Av. Duisburg Face MIVIP Kodjoviakopé",
+      "telephone": "+228 22 21 30 98",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacieeva",
+      "quartier": "Sanguéra",
+      "adresse": "SANGUERA, Klikamé, Non loin du T-OIL",
+      "telephone": "+228 92 16 32 32",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciegratitude",
+      "quartier": "Agoè",
+      "adresse": "Agoè Legbassito Zovadjin non loin du carrefour Avinato",
+      "telephone": "+228 92 18 94 85",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciehedzranawe",
+      "quartier": "",
+      "adresse": "Avenu du Grand Seminaire non loin de la banque Atlantique",
+      "telephone": "+228 96 80 09 27",
+      "lat": 6.1797097,
+      "lon": 1.2387931
+    },
+    {
+      "nom": "Pharmaciej-mimshak",
+      "quartier": "",
+      "adresse": "Rue Tchamba 964, à 50m de la Base SATOM 01 BP : 1391 Hountigomé Lomé - Togo",
+      "telephone": "+228 96 44 31 08",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciejeanne D'arc",
+      "quartier": "",
+      "adresse": "Près de Marox-Renault-Star",
+      "telephone": "+228 22 22 08 01",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciekouessan",
+      "quartier": "Kégué",
+      "adresse": "En face du stade de Kégué",
+      "telephone": "+228 96 80 10 01",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciela Baraka",
+      "quartier": "Agoè",
+      "adresse": "Agoè LOGOPE, non loin de l'ECOLE LA BRUMERE A PROXIMITE DU CAMP GP",
+      "telephone": "+228 90 17 49 28",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciela Flamme D'amour",
+      "quartier": "Kpogan",
+      "adresse": "Qt. Bobole kope / Kpogan Non Loin du cimétière Zogbedjimonou de Kpogan",
+      "telephone": "+228 70 45 70 14",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciela Main de Dieu",
+      "quartier": "Agoè",
+      "adresse": "AGOE ASSIYEYE non loin de l'église des Assemblées de Dieu (Temple Galilée)",
+      "telephone": "+228 93 40 21 21",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciele Jourdain",
+      "quartier": "Tokoin",
+      "adresse": "Boulevard Léopold Sédar SENGHOR, face au CEG Tokoin Wuiti",
+      "telephone": "+228 22 61 56 14",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciele Progres",
+      "quartier": "",
+      "adresse": "Grd contournement, face EPPL Universelle, non loin de la Gendarmerie d'AHADZI-Kpota",
+      "telephone": "+228 70 45 86 55",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciele Rocher",
+      "quartier": "Agoè",
+      "adresse": "Agoè zongo, sur la route national NO l, près du terrain de jeu de golf",
+      "telephone": "+228 92 30 06 56",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciemillenaire",
+      "quartier": "Agoè",
+      "adresse": "Face réserve de la gendarmerie d'Agoè-Nyivé, sur la route de 50 m à 300m du côté Nord",
+      "telephone": "+228 70 21 31 97",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacienouvelle Tulipe",
+      "quartier": "Agoè",
+      "adresse": "Rte de Mission - Tové; Près de la station CAP Agoè-Légbassito",
+      "telephone": "+228 99 47 00 70",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacieoliviers",
+      "quartier": "",
+      "adresse": "01, Rue du Rotary club international angle Bd Felix Houphët-Boigny 08 BP 8480 Lomé 08 TOGO",
+      "telephone": "+228 22 27 04 34",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacieossan",
+      "quartier": "Avédji",
+      "adresse": "Carrefour AVEDZI, face Ets LA LIMOUSINE",
+      "telephone": "+228 70 40 44 25",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciesaint Sylvestre",
+      "quartier": "",
+      "adresse": "Zanguéra,Quartier Sanyramé, non loin du rond-point Sangamé",
+      "telephone": "+228 93 51 51 98",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciesante",
+      "quartier": "",
+      "adresse": "Près de NOPATO",
+      "telephone": "",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciesegbe",
+      "quartier": "Ségbé",
+      "adresse": "Ségbé",
+      "telephone": "+228 92 59 49 35",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciesika",
+      "quartier": "Djagblé",
+      "adresse": "DJAGBLE, Hiheatro à 200m du complexe scolaire la Perseverance rte Akakope-Gbamakope",
+      "telephone": "+228 92 62 06 51",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciesiloe",
+      "quartier": "",
+      "adresse": "Carrefour Aflao A édokoè Atigangomé",
+      "telephone": "+228 90 80 26 39",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciesource de Vie",
+      "quartier": "Tokoin",
+      "adresse": "Face Collège Protestant Tokoin Lomé",
+      "telephone": "+228 22 20 27 59",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciest Joseph",
+      "quartier": "Bè",
+      "adresse": "Bretelle BE KLIKAME",
+      "telephone": "+228 22 25 74 65",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciest Michel",
+      "quartier": "Agoè",
+      "adresse": "Située à Agoè-Nyivé entre la Brasserie BB et l'espace Télécom",
+      "telephone": "+228 22 51 70 22",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciest Paul",
       "quartier": "",
       "adresse": "Bd. Jean Paul 11",
-      "telephone": "+228 91 14 88 88",
-      "lat": 6.1606822,
-      "lon": 1.2338052
-    },
-    {
-      "nom": "Pharmacie Sag'biba",
-      "quartier": "Agoè",
-      "adresse": "AGOE-Nanegbe à côté de la station T-Oil",
-      "telephone": "+228 91 83 87 83",
+      "telephone": "+228 96 80 09 67",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Saint Pio",
-      "quartier": "",
-      "adresse": "KLOBATEME, non loin du CMS Klobatèmé et près du complexe scolaire Le Bon Samaritain",
-      "telephone": "+228 93 40 40 40",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Sala Houbeida",
-      "quartier": "Agoè",
-      "adresse": "Agoè Kelegougan (Koffi Panou, Carrefour O' queens)",
-      "telephone": "+228 91 91 15 35",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Sanguera",
+      "nom": "Pharmaciest Philippe",
       "quartier": "Sanguéra",
-      "adresse": "Près du Iycée Sanguera",
-      "telephone": "+228 70 42 80 80",
+      "adresse": "SANGUERA, Rte Lomé - Kpalimé près de la Station service OANDO",
+      "telephone": "+228 90 67 33 24",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Takoe",
-      "quartier": "Zongo",
-      "adresse": "Avant la station CAP ESSO de Zongo (côté opposé)",
-      "telephone": "+228 91 55 18 04",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Triomphe",
+      "nom": "Pharmacietherya",
       "quartier": "",
-      "adresse": "Quartier Bokpokor, Route contournement, 300 m de carrefour kpala",
-      "telephone": "+228 93 25 80 36",
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nom": "Pharmacie Univers-sante",
-      "quartier": "",
-      "adresse": "Bd. GNASSINGBE Eyadéma, Cité OUA face à l'entrée du CHU-CAMPUS",
+      "adresse": "Petit contournement, à 500m de la Foire internationale Togo 2000",
       "telephone": "",
-      "lat": 6.1825881,
-      "lon": 1.2145868
-    },
-    {
-      "nom": "Pharmacie Veronique",
-      "quartier": "",
-      "adresse": "Avépozo en face de l'école nationale de gendarmerie D'Avépozo",
-      "telephone": "+228 92 03 40 40",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Verte",
-      "quartier": "",
-      "adresse": "Face Ecole du Parti Klikamé",
-      "telephone": "+228 22 25 03 26",
+      "nom": "Pharmacieunion",
+      "quartier": "Bè",
+      "adresse": "Bd Malfakassa, face crèmerie BAMUDAS - BE KPOTA",
+      "telephone": "+228 96 32 97 26",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Vitaflore",
+      "nom": "Pharmacievigueur",
+      "quartier": "Agbalépédogan",
+      "adresse": "Rue 267, AGBALEPEDOGAN, Kilimandjaro",
+      "telephone": "+228 22 51 63 30",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciewastine",
+      "quartier": "Adidogomé",
+      "adresse": "Adidogome logoté, à 400m du carrefour logoté sur la route menant au quartier Lankouvi",
+      "telephone": "+228 92 61 17 00",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmacieyeshua",
       "quartier": "Agoè",
-      "adresse": "Agoè Vakpossito à 100 m de la station Shell Agoè Vakpossito",
-      "telephone": "+228 70 40 22 86",
-      "lat": 6.2220049,
-      "lon": 1.1653079
-    },
-    {
-      "nom": "Pharmacie Vitas",
-      "quartier": "Agoè",
-      "adresse": "Située à Agoè Assiyé é du côté ouest",
-      "telephone": "+228 22 25 63 43",
+      "adresse": "AGOE Vakpossito vers l'Ecole NDE, entre le CMS Mur et le CMS Maranatha",
+      "telephone": "+228 98 77 21 63",
       "lat": null,
       "lon": null
     },
     {
-      "nom": "Pharmacie Zongo",
-      "quartier": "",
-      "adresse": "Togblékopé carrefour Hermann entre Orabank et la station Sanol To bléko",
-      "telephone": "+228 70 49 96 55",
+      "nom": "Pharmaciezilidji",
+      "quartier": "Agoè",
+      "adresse": "Derrière le marche d'agoè zongo",
+      "telephone": "+228 92 61 66 08",
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nom": "Pharmaciezossime",
+      "quartier": "Agoè",
+      "adresse": "AGOE - Zossimé, près du marché",
+      "telephone": "+228 22 55 43 52",
       "lat": null,
       "lon": null
     }
