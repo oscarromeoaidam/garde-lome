@@ -38,21 +38,21 @@ NOMS_MOIS = [
 ]
 MOTIF_MOIS = "|".join(NOMS_MOIS + ["fevrier", "aout", "decembre"])
 MOTIF_PERIODE = re.compile(
-    rf"\bdu\s+(?:(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\s+)?"
+    rf"\bdu\s*(?:(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\s+)?"
     rf"(?P<j1>\d{{1,2}})(?:er)?"
-    rf"(?:\s+(?P<m1>{MOTIF_MOIS}))?(?:\s+(?P<a1>\d{{4}}))?\s+au\s+"
+    rf"(?:\s+(?P<m1>{MOTIF_MOIS}))?(?:\s+(?P<a1>\d{{4}}))?\s*au\s*"
     rf"(?:(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\s+)?"
     rf"(?P<j2>\d{{1,2}})(?:er)?\s+(?P<m2>{MOTIF_MOIS})(?:\s+(?P<a2>\d{{4}}))?",
     re.IGNORECASE,
 )
 # La page de l'INAM écrit par exemple « du octobre 02 au 09 novembre 2026 ».
 MOTIF_PERIODE_INVERSEE = re.compile(
-    rf"\bdu\s+(?P<m1>{MOTIF_MOIS})\s+(?P<j1>\d{{1,2}})\s+au\s+"
+    rf"\bdu\s*(?P<m1>{MOTIF_MOIS})\s+(?P<j1>\d{{1,2}})\s+au\s+"
     rf"(?P<j2>\d{{1,2}})\s+(?P<m2>{MOTIF_MOIS})\s+(?P<a2>\d{{4}})",
     re.IGNORECASE,
 )
 MOTIF_PERIODE_CHIFFRES = re.compile(
-    r"\bdu\s+(\d{1,2})/(\d{1,2})/(\d{4})\s+au\s+(\d{1,2})/(\d{1,2})/(\d{4})", re.IGNORECASE
+    r"\bdu\s*(\d{1,2})/(\d{1,2})/(\d{4})\s+au\s+(\d{1,2})/(\d{1,2})/(\d{4})", re.IGNORECASE
 )
 MOTIF_PHARMACIE = re.compile(
     r"\bpharmacie(?!s)\b\s+(.+?)(?=\s*(?:[,;:()\n]|\s[-–—]\s|\bpharmacie\b|$))",
@@ -358,7 +358,7 @@ def appeler_ia(contenu, modele, cle):
         API_IA,
         data=json.dumps({
             "model": modele,
-            "max_tokens": 3000,
+            "max_tokens": 8000,
             "messages": [{"role": "user", "content": contenu}],
         }).encode(),
         headers={
@@ -470,13 +470,17 @@ def fiche_inconnue(candidat):
 def obtenir_liste(config, annuaire, precedente, aujourdhui):
     document = lire_source(config, aujourdhui)
     liste = extraire_sans_ia(document.texte, aujourdhui)
-    liste.candidats = extraire_tableau(document.lignes) or liste.candidats
+    tableau = extraire_tableau(document.lignes)
+    liste.candidats = tableau or liste.candidats
     trouvees, inconnues = construire_fiches(liste.candidats, annuaire)
     erreurs = controler(liste, trouvees, inconnues, aujourdhui, config["controles"], precedente)
     cle = os.environ.get("ANTHROPIC_API_KEY")
     if erreurs and cle:
         print("Lecture simple insuffisante, passage à l'IA.")
         liste = extraire_ia(document, aujourdhui, config, cle)
+        if tableau:
+            # Le tableau garde les téléphones et adresses : l'IA ne sert alors qu'à lire la période.
+            liste.candidats = tableau
         trouvees, inconnues = construire_fiches(liste.candidats, annuaire)
         erreurs = controler(liste, trouvees, inconnues, aujourdhui, config["controles"], precedente)
     return liste, trouvees, inconnues, erreurs

@@ -102,6 +102,25 @@ class PageInam(unittest.TestCase):
         liste = robot.extraire_sans_ia(self.document.texte, dt.date(2026, 11, 4))
         self.assertEqual(liste.debut, dt.date(2026, 11, 2))
 
+    def test_periode_collee_aux_balises(self):
+        texte = robot.html_vers_texte(
+            "<p><strong>Liste des pharmacies du</strong><span><strong>14 au <span>21</span>"
+            " décembre 2</strong><strong>026</strong></span></p>")
+        liste = robot.extraire_sans_ia(texte, dt.date(2026, 12, 14))
+        self.assertEqual((liste.debut, liste.fin), (dt.date(2026, 12, 14), dt.date(2026, 12, 21)))
+
+    def test_ia_garde_le_tableau(self):
+        page = self.PAGE.encode().replace(b" du ", b" semaine ")
+        config = {"demo": False, "source": {"nom": "Test", "url": "https://exemple.test"},
+                  "controles": {**REGLES, "min_pharmacies": 1}, "ia": {"modele": "test"}}
+        reponse = json.dumps({"debut": "2026-11-02", "fin": "2026-11-09", "pharmacies": [{"nom": "X"}]})
+        document = robot.decoder(page, "text/html")
+        with mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "k"}), \
+                mock.patch.object(robot, "lire_source", return_value=document), \
+                mock.patch.object(robot, "appeler_ia", return_value=reponse):
+            liste, *_ = robot.obtenir_liste(config, ANNUAIRE, None, dt.date(2026, 11, 4))
+        self.assertEqual(len(liste.candidats), 4)
+
     def test_fiches(self):
         annuaire = [{"nom": "Pharmacie du Centre", "quartier": "", "lat": 6.1, "lon": 1.2}]
         fiches, inconnues = robot.construire_fiches(self.lignes, annuaire)
