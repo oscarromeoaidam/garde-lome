@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,6 +51,15 @@ jobs:
           path: site
       - uses: actions/deploy-pages@v4
         id: deploiement
+        continue-on-error: true
+
+      # GitHub ne retrouve parfois pas l'archive juste après l'envoi : on attend puis on réessaie une fois.
+      - name: Attendre avant de réessayer la publication
+        if: steps.deploiement.outcome == 'failure'
+        run: sleep 60
+      - uses: actions/deploy-pages@v4
+        id: deploiement2
+        if: steps.deploiement.outcome == 'failure'
 
       - name: Signaler un problème
         if: steps.robot.outcome == 'failure'
